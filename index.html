@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Practice DCC technology skills at your own pace."><title>DCC Technology Training Center</title><link rel="stylesheet" href="style.css"><script src="content.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><button class="brand" data-nav="home" aria-label="Training home"><span class="brand-mark">DCC</span><span><strong>DUTCHESS COMMUNITY COLLEGE</strong><small>Adult Learner Orientation</small></span></button><div class="top-actions"><button id="menu" class="mobile ghost" aria-label="Toggle course navigation" aria-expanded="false">☰</button><button id="mode" class="ghost" aria-pressed="false">Instructor mode</button><button id="settings" class="ghost" aria-label="Accessibility settings" aria-expanded="false">Aa <span>Accessibility</span></button></div></header>
+<div id="settings-panel" class="settings" hidden><strong>Accessibility</strong><label><input id="large" type="checkbox"> Larger text</label><label><input id="contrast" type="checkbox"> High contrast</label><label><input id="motion" type="checkbox"> Reduce motion</label></div>
+<div class="layout"><aside id="sidebar" aria-label="Course navigation"><div class="side-intro"><span class="eyebrow">TECHNOLOGY WORKSHOP</span><h2>Tech #2</h2><div class="progress-label"><span>Your progress</span><strong id="progress-count">0 / 8</strong></div><progress id="progress-bar" max="8" value="0"></progress></div><nav id="nav"></nav><div class="side-bottom"><span class="eyebrow">STUDENT RESOURCES</span><a href="https://my.sunydutchess.edu" target="_blank" rel="noopener">myDCC portal ↗</a><a href="https://print.sunydutchess.edu" target="_blank" rel="noopener">Pharos printing ↗</a><button class="text-button" data-nav="reference">Technology reference</button><button id="reset" class="text-button muted">Reset local progress</button></div></aside><main id="main" tabindex="-1"></main></div>
+<dialog id="image-dialog"><button id="close-image" class="secondary">Close image</button><img id="zoom-image" alt=""><p id="zoom-caption"></p></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
